@@ -1,0 +1,6 @@
+**/[Bb]in/
+**/[Oo]bj/
+**/TestResults/
+.vs/
+.DS_Store
+*.user

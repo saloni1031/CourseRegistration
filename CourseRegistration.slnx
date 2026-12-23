@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/CourseRegistration.Api/CourseRegistration.Api.csproj" />
+  <Project Path="tests/CourseRegistration.Tests/CourseRegistration.Tests.csproj" />
+</Solution>
